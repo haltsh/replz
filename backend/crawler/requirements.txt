@@ -1,0 +1,14 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+pydantic==2.5.0
+
+
+
+
+# Run steps
+# 1) python -m venv .venv && source .venv/bin/activate (Windows: .venv\\Scripts\\activate)
+# 2) pip install -r requirements.txt
+# 3) uvicorn server:app --reload --port 8000
+# 4) In JS: fetch("http://localhost:8000/recommend", {method:'POST', body: JSON.stringify({ingredients:["소고기","미역"]), headers:{'Content-Type':'application/json'}})
